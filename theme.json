@@ -3,7 +3,7 @@
   "displayName": "Shop",
   "version": "1.0.0",
   "description": "Commerce-forward theme for product listings, offers, bundles, and companion monetization funnels.",
-  "author": "Phantasy Team",
+  "author": "Phantasy Labs",
   "workspace": "site",
   "extensionKind": "presentation",
   "pages": {
@@ -15,5 +15,12 @@
   "layouts": {
     "base": "layouts/base.html"
   },
-  "assets": "assets"
+  "assets": "assets",
+  "configSchema": {
+    "accentColor": {
+      "type": "color",
+      "default": "#f97316",
+      "label": "Accent Color"
+    }
+  }
 }
