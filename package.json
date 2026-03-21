@@ -1,19 +1,40 @@
 {
   "name": "@phantasy/theme-shop",
-  "version": "1.0.0",
-  "description": "shop theme",
-  "main": "theme.json",
-  "type": "module",
-  "files": ["theme.json", "pages/", "layouts/", "partials/", "assets/"],
-  "keywords": ["phantasy", "theme", "shop"],
-  "author": "Phantasy Labs",
+  "version": "2.0.1",
+  "private": false,
+  "description": "Commerce-forward theme for product listings, offers, bundles, and companion monetization funnels.",
   "license": "MIT",
+  "files": [
+    "assets",
+    "layouts",
+    "pages",
+    "theme.json",
+    "README.md",
+    "STATUS.md",
+    "SYNC_MANIFEST.json",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "keywords": [
+    "phantasy",
+    "theme",
+    "shop",
+    "commerce",
+    "products",
+    "business"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/phantasy-bot/theme-shop"
   },
+  "homepage": "https://github.com/phantasy-bot/theme-shop",
+  "publishConfig": {
+    "access": "public"
+  },
   "phantasy": {
-    "type": "theme",
-    "category": "shop"
+    "kind": "theme",
+    "workspace": "site",
+    "extensionKind": "presentation",
+    "themeRoot": "."
   }
 }
