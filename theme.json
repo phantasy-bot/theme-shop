@@ -1,22 +1,26 @@
 {
   "name": "shop",
   "displayName": "Shop",
-  "version": "1.0.0",
-  "description": "Product catalog with x402 payments",
+  "version": "2.0.0",
+  "description": "Commerce-forward theme for product listings, offers, bundles, and companion monetization funnels.",
   "author": "Phantasy Labs",
-  "thumbnail": "thumbnail.png",
+  "workspace": "site",
+  "extensionKind": "presentation",
   "pages": {
-    "index": { "template": "pages/index.html", "route": "/" },
-    "product": { "template": "pages/product.html", "route": "/product/:slug" }
+    "index": {
+      "template": "pages/index.html",
+      "route": "/"
+    }
   },
   "layouts": {
     "base": "layouts/base.html"
   },
-  "assets": "assets/",
+  "assets": "assets",
   "configSchema": {
-    "accentColor": { "type": "color", "default": "#10b981", "label": "Accent Color" },
-    "currency": { "type": "string", "default": "USD", "label": "Currency" },
-    "showPrices": { "type": "boolean", "default": true, "label": "Show Prices" },
-    "currencySymbol": { "type": "string", "default": "$", "label": "Currency Symbol" }
+    "accentColor": {
+      "type": "color",
+      "default": "#f97316",
+      "label": "Accent Color"
+    }
   }
 }
